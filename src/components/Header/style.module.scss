@@ -1,0 +1,63 @@
+header {
+    min-width: 300px;
+    width: 100%;
+    height: 64px;
+    background-color: #121212;
+    display: flex;
+    user-select: none;
+}
+
+.leftFolder, .rightFolder {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.leftFolder {
+    // Сделать, чтобы высота хитбоксов была одинаковая
+    & .FALogo {
+        height: 60px;
+        cursor: pointer;
+    }
+    & .FAInsc {
+        height: 30px;
+        cursor: pointer;
+    }
+}
+
+.rightFolder {
+    justify-content: flex-end;
+    padding-right: 6px;
+    & .rightFolder__buttons {
+        display: flex;
+        gap: 12px;
+    }
+    & .line {
+        width: 24px;
+        height: 2px;
+        border-radius: 9999px;
+        background-color: #A7A7A7;
+        transform: rotate(90deg);
+    }
+    & .language {
+        width: 36px;
+        height: 24px;
+        background-color: #fff;
+        border-radius: 5px;
+        border: 0;
+        cursor: pointer;
+    }
+    & .burger {
+        height: 65%;
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .rightFolder {
+        & .rightFolder__buttons {display: none;}
+        & .line {display: none;}
+        & .language {display: none;}
+        & .burger {display: flex;}
+    }
+}

@@ -1,0 +1,20 @@
+button {
+    width: 132px;
+    height: 36px;
+    border: 0;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+    &:hover {
+        opacity: 0.9; // Сделать, чтобы не опасити, а bc.
+    }
+
+    & p {
+        font-size: 0.9rem;
+        font-weight: bold;
+        white-space: nowrap;
+    }
+}
